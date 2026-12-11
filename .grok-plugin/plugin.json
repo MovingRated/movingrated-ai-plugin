@@ -1,0 +1,24 @@
+{
+  "name": "movingrated-ai",
+  "displayName": "MovingRated AI",
+  "version": "1.0.0",
+  "description": "Connect MovingRated AI, the AI desk for moving companies, to your AI assistant. Ask about leads, quotes, bookings, jobs and follow-ups, with the permissions you choose.",
+  "author": {
+    "name": "Aurum Transfers Limited",
+    "url": "https://movingrated.com"
+  },
+  "homepage": "https://pro.movingrated.com",
+  "repository": "https://github.com/MovingRated/movingrated-ai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "moving",
+    "movers",
+    "crm",
+    "leads",
+    "quotes",
+    "dispatch",
+    "movingrated-ai"
+  ],
+  "logo": "assets/icon.png",
+  "mcpServers": "./.mcp.json"
+}
