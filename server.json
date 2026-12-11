@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.movingrated.crm/movingrated-ai",
   "title": "MovingRated AI",
-  "description": "Moving company CRM connector: ask your AI assistant about leads, quotes, bookings, jobs and follow-ups.",
+  "description": "Moving company CRM connector for leads, quotes, bookings, jobs, and follow-ups in MovingRated Pro.",
   "version": "1.0.0",
   "websiteUrl": "https://pro.movingrated.com",
   "repository": {
